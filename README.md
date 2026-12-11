@@ -1,0 +1,2 @@
+# MyAutoSlot
+ My Android Project
